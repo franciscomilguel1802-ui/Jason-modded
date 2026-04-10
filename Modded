@@ -1099,13 +1099,13 @@ Accessories = {
 -- request
 { MeshId = "14768666349", Name = "Torso", Offset = CFrame.Angles(0, 0, 0), TextureId = "14768664565" },
 { MeshId = "14768684979", Names = { "Left Arm", "Right Arm"}, Offset = CFrame.Angles(0, 0, 1.57), TextureId = "14768683674" },
--- Align Set 1
+-- Align Set 1(Modded)
 { MeshId = "71367027767297", TextureId = "86745095380120", Name = "Reanimate_Chainsaw", Offset = CFrame.Angles(0.75, 1.57, 0)},--84451219120140
 { MeshId = "82149851412853", TextureId = "130342983866835", Name = "Reanimate_Machete", Offset = CFrame.Angles(Rad(0), 0, Rad(180))},--84451219120140
 { MeshId = "127403731179315", TextureId = "136546192561005", Name = "Reanimate_Dummy", Offset = CFrame.new(0, -1, 0) * CFrame.Angles(Rad(0), Rad(180), Rad(0))},--84451219120140
 -- Align Set 2
-{ MeshId = "14952028037", TextureId = "14952070513", Name = "Reanimate_Chainsaw", Offset = CFrame.Angles(Rad(-25), Rad(0), Rad(180))},
-{ MeshId = "5555532600", TextureId = "5555532634", Name = "Reanimate_Machete", Offset = CFrame.new(0, 0, 0) * CFrame.Angles(Rad(0), Rad(0), Rad(0))},
+{ MeshId = "4315410540", TextureId = "4315250791", Name = "Reanimate_Chainsaw", Offset = CFrame.Angles(Rad(-25), Rad(0), Rad(180))},
+{ MeshId = "17769704546", TextureId = "17770031648", Name = "Reanimate_Machete", Offset = CFrame.new(0, 0, 0) * CFrame.Angles(Rad(0), Rad(0), Rad(0))},
 { MeshId = "8233279368", TextureId = "8233279473", Name = "Reanimate_Dummy", Offset = CFrame.new(0, -1, 0) * CFrame.Angles(Rad(0), Rad(180), Rad(0))},
 -- Align Set 3
 { MeshId = "107492494696754", TextureId = "74020622641771", Name = "Reanimate_Chainsaw", Offset = CFrame.new(0.5, 0, 0) * CFrame.Angles(Rad(-155), Rad(90), Rad(0))},
